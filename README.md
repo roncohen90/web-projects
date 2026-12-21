@@ -6,7 +6,7 @@ Websites I built with HTML in VS Code.
 
 A Hebrew website for a jewelry studio, with selected works, a diamond 4Cs guide, upgrade and trade in information, and WhatsApp consultation.
 
-See the dedicated repo: [orel-waizman-jewelry](https://github.com/roncohen90/orel-waizman-jewelry)
+See the dedicated repo: [Jewelry](https://github.com/roncohen90/jewelry)
 
 ## K9 APEX // APPA
 
